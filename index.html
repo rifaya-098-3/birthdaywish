@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Paa 💙</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="birthday-style.css">
+</head>
+
+<body>
+
+    <!-- Password Screen -->
+<!-- PASSWORD SCREEN -->
+<div id="passwordScreen">
+
+    <div class="glass-card">
+
+        <h2>US</h2>
+
+        <h1>💙</h1>
+
+        <p>
+            Some memories are meant only for one special person.
+        </p>
+
+        <input
+            type="password"
+            input type="date"id="passwordInput"
+            placeholder="Our Special Day">
+
+        <button onclick="checkPassword()">
+            Reveal Our Story
+        </button>
+
+        <p id="errorMessage"></p>
+
+    </div>
+
+</div>
+
+<!-- LOADER -->
+
+<div id="loader">
+
+    <div class="loader-heart">💙</div>
+
+    <h2>Loading Precious Memories...</h2>
+
+</div>
+
+<!-- STARS -->
+
+<canvas id="starCanvas"></canvas>
+<div id="stars-container"></div>            
+
+
+<!-- FLOATING HEARTS -->
+
+<div id="hearts-container"></div>
+
+<!-- INTRO -->
+
+<section id="intro">
+
+    <div class="intro-content">
+
+        <h1 id="intro-title"></h1>
+
+        <p class="intro-subtitle">
+
+            A journey created for someone special.
+
+        </p>
+
+        <div id="countdown"></div>
+
+        <button id="beginBtn">
+
+            Begin The Journey ✨
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="glass hero-card">
+
+        <h1 class="hero-title">
+            Happy Birthday Paa 💙
+        </h1>
+
+        <p class="hero-text">
+            Today isn't just another day.
+            It's the celebration of someone who has made countless memories more beautiful.
+        </p>
+
+        <button id="heroNextBtn" class="nextBtn">
+    Continue →
+</button>
+
+    </div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section class="timeline-section">
+
+    <h2 class="section-title">
+
+        The Story Of Us
+
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-card reveal">
+
+            <h3>Memory</h3>
+
+            <p>
+
+                first day of us 10/09/2025,got connect with eachother
+
+            </p>
+
+        </div>
+
+        <div class="timeline-card reveal">
+
+            <h3>Memory</h3>
+
+            <p>
+
+                 first meet in exam hall,make you talk to me
+            </p>
+
+        </div>
+
+        <div class="timeline-card reveal">
+
+            <h3>Memory</h3>
+
+            <p>
+
+                first talk for pen,start our conversation
+
+            </p>
+
+        </div>
+
+        <div class="timeline-card reveal">
+
+            <h3>Memory</h3>
+
+            <p>
+
+               the day us only in library,share lot about us
+
+            </p>
+
+        </div>
+
+        <div class="timeline-card reveal">
+
+            <h3>Memory</h3>
+
+            <p>
+
+              the person i fed first,make our relationship more stronger
+
+            </p>
+
+        </div>
+
+    </div>
+<div class="next-btn-container">
+    <button id="timelineBtn" class="nextBtn">
+        Continue →
+    </button>
+</div>                          
+
+</section>
+
+<!-- REASONS -->
+
+<section class="reasons">
+
+    <h2 class="section-title">
+
+        Reasons You're Amazing
+
+    </h2>
+
+    <div class="reasons-grid">
+
+        <div class="glass reason-card reveal">
+             Kind Heart
+        </div>
+
+        <div class="glass reason-card reveal">
+            Beautiful Smile
+        </div>
+
+        <div class="glass reason-card reveal">
+           Positive Energy
+        </div>
+
+        <div class="glass reason-card reveal">
+           Caring Nature
+        </div>
+
+        <div class="glass reason-card reveal">
+           One Of A Kind
+        </div>
+
+        <div class="glass reason-card reveal">
+           Simply Amazing
+        </div>
+
+        <div class="glass reason-card reveal">
+           Sensitive
+        </div>
+
+        <div class="glass reason-card reveal">
+           Emotional
+        </div>
+
+    </div>
+
+    <div class="next-btn-container">
+    <button id="reasonsBtn" class="nextBtn">
+        Continue →
+    </button>
+</div>
+
+</section>
+
+<!-- POLAROID WALL -->
+
+<section class="gallery-section">
+
+    <h2 class="section-title">
+
+        Moments Worth Remembering
+
+    </h2>
+
+    <div class="polaroid-wall">
+
+        <div class="polaroid reveal">
+            <img src="images\h.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\i.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\r.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\her1.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\e.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\her5.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\her6.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+        <div class="polaroid reveal">
+            <img src="images\her8.jpeg">
+            <p>Favorite Memory</p>
+        </div>
+
+    </div>
+
+    <div class="next-btn-container">
+    <button id="galleryBtn" class="nextBtn">
+        Continue →
+    </button>
+</div>
+
+</section>
+
+<!-- SECRET MESSAGES -->
+
+<section class="secret-section">
+
+    <h2 class="section-title">
+
+        Hidden Stars 
+
+    </h2>
+
+    <p>
+
+        Click the stars...
+
+    </p>
+
+    <div class="secret-stars">
+
+        <span class="secret-star" data-msg="Thank you for every memory.">⭐</span>
+
+        <span class="secret-star" data-msg="You make ordinary days special.">⭐</span>
+
+        <span class="secret-star" data-msg="I appreciate you more than you know.">⭐</span>
+
+        <span class="secret-star" data-msg="Thank you for being part of my story.">⭐</span>
+
+        <span class="secret-star" data-msg="thank you for comming">⭐</span>
+
+    </div>
+
+    <div id="secretMessage"></div>
+
+    <div class="next-btn-container">
+    <button id="secretBtn" class="nextBtn">
+        Continue →
+    </button>
+</div>
+
+</section>
+
+<!-- MEMORY JAR -->
+
+<section class="memory-jar-section">
+
+    <h2 class="section-title">
+
+        Memory Jar 💙
+
+    </h2>
+
+    <button id="memoryBtn">
+
+        Open A Memory
+
+    </button>
+
+    <div id="memoryOutput">
+
+        Click the button.
+
+    </div>
+
+    <div class="next-btn-container">
+    <button id="memoryNextBtn" class="nextBtn">
+        Continue →
+    </button>
+</div>
+
+</section>
+
+<!-- LETTER -->
+
+<section class="letter-section">
+
+    <div class="glass letter-card">
+
+        <h2>
+
+            Dear Paa 💙
+
+        </h2>
+
+        <p id="typedLetter">I never thought I would find someone like you to talk to. Usually, I never come across someone whose personality is anything like mine, and honestly, you aren't exactly like me either. But somehow, you've become the closest person to the kind of person I always wished I had. I don't know how it happened.
+
+Even though we've only been talking for a short time, it feels like we've known each other for years. We've built a bond that feels so deep.
+
+I don't know why I like you this much. I honestly don't know what made you so special to me. But one thing I do know is that I want this bond to last for a lifetime.
+
+No matter how many fights we have, in the end, we always come back to each other. I never want to leave you, and I never will. No matter how big the fight is, I want it to end that very night so that we can wake up the next day like nothing ever happened.
+
+I don't know what it is about you that made me like you so much. You're not even the type of person I usually like. But even the people who were exactly my type were never as special to me as you are.
+
+No matter how much we fight, I can't leave you, and I never will. Because you're something different to me. I don't know why, but you are.
+
+No matter how far I walk away after a fight, I know that the place I'll always come back to is you.
+
+I don't know if you'll believe me or not, but even if I have many friends, you're still something different. I don't know how you see me, but to me, you'll always be very special.
+
+I will never leave you. Even if you tell me to go away, I'll still come back to you. No matter how many fights we have, I just can't walk away from you.
+
+You already know this. You're the first person I ever went back to on my own. You're also the first person I've ever apologized to. After my mom, you're the one who has become so incredibly special in my life.
+
+Today is a very special day because it's the first birthday you'll celebrate after coming into my life.
+
+I wanted to make this birthday incredibly special for you. I tried my absolute best. I don't know if this is the best I could give you, but I gave you everything I could.
+
+I know I've hurt you a lot. But no matter who comes into my life, no one can ever replace your place because you're something different to me.
+
+No matter who I talk to, they'll never be you. Please never forget that.
+
+I will never leave you. Even if one day a situation forces us apart, you'll always remain just as special to me as you are today. No matter who comes into my life, that will never change. Please don't ever forget that.
+
+I don't know if these words will make you happy, but I truly want to make this birthday unforgettable and memorable for you. I want this to be the most unforgettable birthday of your entire life.
+
+I don't even know how to express everything I feel.
+
+I know you never openly tell me what's on your mind. But whether you realize it or not, I understand what you're thinking.
+
+Sometimes I understand so many things about you, but I pretend that I don't because I want you to say those things yourself. I don't know if you've noticed that, but maybe you already have.
+
+There has never been a moment when I didn't try to understand you, and there never will be. I'll keep trying to understand you even better.
+
+No matter how much we fight, I can never leave you. I simply can't.
+
+Anyway, I pray that you always stay as happy as you are today. I hope you're always surrounded by happiness, good health, and prosperity.
+
+Please don't overthink anything. I'm here for you, and I always will be. Never forget that.
+
+Stay blessed. Stay happy forever.
+
+I know you smile on the outside while hiding everything you're carrying inside. I'll always be genuine with you.
+
+If you can, try to share those feelings with me. I know I haven't really expressed myself to you until now, but maybe in the future, I'll do my best to express myself better.
+
+I don't know what else to say.
+
+Just stay happy. Stay joyful.
+
+Please don't hurt yourself.
+
+Take care of yourself and stay safe.
+
+Even if one day I walk away because you tell me that you don't want me anymore, if you ever want to fight with me, come back. Even if i tell you that i don't want you at all, still come back and talk to me. Just come and stand in front of me. Once my heart changes, I'll be the one who starts talking.
+
+Yes, I do have ego and stubbornness. But please don't leave because of that.
+
+If I make a mistake, come and fight with me. If you can, help me change. If I can't change immediately, at least let me try.
+
+But don't leave because of it.
+
+Don't stop talking to me.
+
+Don't stay silent.
+
+Instead, let's fight, talk, and solve everything together.
+
+Okay?
+
+I wish you the happiest, most unforgettable, and most memorable day of your entire life.
+
+Happy Birthday, my dear. ❤️</p>
+
+
+    </div>
+
+    <div class="next-btn-container">
+    <button id="letterBtn" class="nextBtn">
+        Final Surprise →
+    </button>
+</div> 
+
+</section>
+
+
+<!-- FINAL SURPRISE -->
+
+<section id="final-section">
+
+    <div class="final-content">
+
+        <h2>
+            One Last Thing...
+        </h2>
+
+        <button id="finalBtn">
+            Click Here 💙
+        </button>
+
+    </div>
+
+</section>
+
+<!-- CINEMATIC END -->
+
+<div id="cinematicEnding">
+
+    <div class="ending-text">
+
+        <p>Thank you for every memory.</p>
+
+        <p>Thank you for every laugh.</p>
+
+        <p>Thank you for being you.</p>
+
+        <h1>Happy Birthday Paa 💙</h1>
+
+    </div>
+
+</div>
+
+<div class="cursor"></div>
+
+<canvas id="fireworks"></canvas>
+
+<script src="birthday-script.js"></script>
+
+</body>
+</html>
